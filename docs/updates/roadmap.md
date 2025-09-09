@@ -44,8 +44,8 @@ Client Scripting Finally
 
 Better Operation/User Management
 
-- Multiple Operations Support
+- Multiple Engagement Support (Client Side)
 - User Roles
 - ICMP Support
-- Custom Logging
+- Custom User-defined Logging
 - Generate Reports

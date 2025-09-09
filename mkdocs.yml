@@ -28,6 +28,7 @@ nav:
     - cs2g: tools/cs2g.md
     - db2p: tools/db2p.md
   - Updates:
+    - Overview: updates/outline.md
     - Roadmap: updates/roadmap.md
     - v0.1.0: updates/v0.1.0.md
 
